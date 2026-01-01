@@ -34,5 +34,4 @@ Open Hand | Pinch Gesture | Fist Gesture
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Divyanshu-sharma-coder/Modern-Hand-Tracking-AR-UI.git
-cd Modern-Hand-Tracking-AR-UI
+
