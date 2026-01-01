@@ -31,7 +31,6 @@ Open Hand | Pinch Gesture | Fist Gesture
 
 ## Installation
 
-1. Clone the repository:
 
 
 
