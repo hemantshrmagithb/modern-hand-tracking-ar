@@ -33,5 +33,5 @@ Open Hand | Pinch Gesture | Fist Gesture
 
 1. Clone the repository:
 
-```bash
+
 
